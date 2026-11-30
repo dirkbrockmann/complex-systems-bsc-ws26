@@ -1,18 +1,18 @@
 [
   {
-    "explorable": "Horde of the Flies",
-    "topic": "The Vicsek-Model",
-    "link": "https://www.complexity-explorables.org/explorables/horde-of-the-flies/",
-    "student": "",
-    "date": "",
+    "explorable": "Lotka Martini",
+    "topic": "The Lotka-Volterra model",
+    "link": "https://www.complexity-explorables.org/explorables/lotka-martini/",
+    "student": "Omar Gallardo",
+    "date": "Wed. - 09.12.2026",
     "presentation": ""
   },
   {
-    "explorable": "Spin Wheels",
-    "topic": "Phase-coupled oscillators on a lattice",
-    "link": "https://www.complexity-explorables.org/explorables/spin-wheels/",
-    "student": "Aukha Stoppa",
-    "date": "",
+    "explorable": "A Patchwork Darwinge",
+    "topic": "Evolution: Variation and Selection",
+    "link": "https://www.complexity-explorables.org/explorables/a-patchwork-darwinge/",
+    "student": "Gabriel Hauser",
+    "date": "Wed. - 09.12.2026",
     "presentation": ""
   },
   {
@@ -20,6 +20,62 @@
     "topic": "The spatial hypercycle model",
     "link": "https://www.complexity-explorables.org/explorables/eigenartig/",
     "student": "Elena Thorhauer",
+    "date": "Thu. - 10.12.2026",
+    "presentation": ""
+  },
+  {
+    "explorable": "Spin Wheels",
+    "topic": "Phase-coupled oscillators on a lattice",
+    "link": "https://www.complexity-explorables.org/explorables/spin-wheels/",
+    "student": "Aukha Stoppa",
+    "date": "Thu. - 10.12.2026",
+    "presentation": ""
+  },
+  {
+    "explorable": "Epidemonic",
+    "topic": "The SIRS epidemic model",
+    "link": "https://www.complexity-explorables.org/explorables/epidemonic/",
+    "student": "Hans Fritzsch",
+    "date": "Thu. - 17.12.2026",
+    "presentation": ""
+  },
+  {
+    "explorable": "Critically Inflammatory",
+    "topic": "A forrest fire model",
+    "link": "https://www.complexity-explorables.org/explorables/critically-inflammatory/",
+    "student": "Anne Altwein",
+    "date": "Thu. - 17.12.2026",
+    "presentation": ""
+  },
+  {
+    "explorable": "Flock'n Roll",
+    "topic": "Collective behavior and swarming",
+    "link": "https://www.complexity-explorables.org/explorables/flockn-roll/",
+    "student": "Lina Lazik",
+    "date": "Wed. - 06.01.2027",
+    "presentation": ""
+  },
+  {
+    "explorable": "Facebooked Flu Shots",
+    "topic": "Network vaccination",
+    "link": "https://www.complexity-explorables.org/explorables/facebooked-flu-shots/",
+    "student": "Vivian Volkmann",
+    "date": "Wed. - 06.01.2027",
+    "presentation": ""
+  },
+  {
+    "explorable": "Into the Dark",
+    "topic": "Collective intelligence",
+    "link": "https://www.complexity-explorables.org/explorables/into-the-dark/",
+    "student": "Louis Kempe",
+    "date": "Thu. - 07.01.2027",
+    "presentation": ""
+  },
+  {
+    "explorable": "Horde of the Flies",
+    "topic": "The Vicsek-Model",
+    "link": "https://www.complexity-explorables.org/explorables/horde-of-the-flies/",
+    "student": "",
     "date": "",
     "presentation": ""
   },
@@ -32,26 +88,10 @@
     "presentation": ""
   },
   {
-    "explorable": "Critically Inflammatory",
-    "topic": "A forrest fire model",
-    "link": "https://www.complexity-explorables.org/explorables/critically-inflammatory/",
-    "student": "Anne Altwein",
-    "date": "",
-    "presentation": ""
-  },
-  {
     "explorable": "Dr. Fibryll & Mr. Glyde",
     "topic": "Pulse-coupled oscillators",
     "link": "https://www.complexity-explorables.org/explorables/dr-fibryll-and-mr-glyde/",
     "student": "",
-    "date": "",
-    "presentation": ""
-  },
-  {
-    "explorable": "Facebooked Flu Shots",
-    "topic": "Network vaccination",
-    "link": "https://www.complexity-explorables.org/explorables/facebooked-flu-shots/",
-    "student": "Vivian Volkmann",
     "date": "",
     "presentation": ""
   },
@@ -72,34 +112,10 @@
     "presentation": ""
   },
   {
-    "explorable": "A Patchwork Darwinge",
-    "topic": "Evolution: Variation and Selection",
-    "link": "https://www.complexity-explorables.org/explorables/a-patchwork-darwinge/",
-    "student": "Gabriel Hauser",
-    "date": "",
-    "presentation": ""
-  },
-  {
-    "explorable": "Into the Dark",
-    "topic": "Collective intelligence",
-    "link": "https://www.complexity-explorables.org/explorables/into-the-dark/",
-    "student": "Louis Kempe",
-    "date": "",
-    "presentation": ""
-  },
-  {
     "explorable": "Barista's Secret",
     "topic": "Percolation on a lattice",
     "link": "https://www.complexity-explorables.org/explorables/baristas-secret/",
     "student": "",
-    "date": "",
-    "presentation": ""
-  },
-  {
-    "explorable": "Lotka Martini",
-    "topic": "The Lotka-Volterra model",
-    "link": "https://www.complexity-explorables.org/explorables/lotka-martini/",
-    "student": "Omar Gallardo",
     "date": "",
     "presentation": ""
   },
@@ -112,26 +128,10 @@
     "presentation": ""
   },
   {
-    "explorable": "Flock'n Roll",
-    "topic": "Collective behavior and swarming",
-    "link": "https://www.complexity-explorables.org/explorables/flockn-roll/",
-    "student": "Lina Lazik",
-    "date": "",
-    "presentation": ""
-  },
-  {
     "explorable": "Cycledelic",
     "topic": "The spatial rock-paper-scissors game",
     "link": "https://www.complexity-explorables.org/explorables/cycledelic/",
     "student": "",
-    "date": "",
-    "presentation": ""
-  },
-  {
-    "explorable": "Epidemonic",
-    "topic": "The SIRS epidemic model",
-    "link": "https://www.complexity-explorables.org/explorables/epidemonic/",
-    "student": "Hans Fritzsch",
     "date": "",
     "presentation": ""
   }
