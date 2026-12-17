@@ -16,22 +16,6 @@
     "presentation": ""
   },
   {
-    "explorable": "Eigenartig",
-    "topic": "The spatial hypercycle model",
-    "link": "https://www.complexity-explorables.org/explorables/eigenartig/",
-    "student": "Elena Thorhauer",
-    "date": "Thu. - 10.12.2026",
-    "presentation": ""
-  },
-  {
-    "explorable": "Spin Wheels",
-    "topic": "Phase-coupled oscillators on a lattice",
-    "link": "https://www.complexity-explorables.org/explorables/spin-wheels/",
-    "student": "Aukha Stoppa",
-    "date": "Thu. - 10.12.2026",
-    "presentation": ""
-  },
-  {
     "explorable": "Epidemonic",
     "topic": "The SIRS epidemic model",
     "link": "https://www.complexity-explorables.org/explorables/epidemonic/",
@@ -69,6 +53,22 @@
     "link": "https://www.complexity-explorables.org/explorables/into-the-dark/",
     "student": "Louis Kempe",
     "date": "Thu. - 07.01.2027",
+    "presentation": ""
+  },
+  {
+    "explorable": "Spin Wheels",
+    "topic": "Phase-coupled oscillators on a lattice",
+    "link": "https://www.complexity-explorables.org/explorables/spin-wheels/",
+    "student": "Aukha Stoppa",
+    "date": "Thu. - 07.01.2027",
+    "presentation": ""
+  },
+  {
+    "explorable": "Eigenartig",
+    "topic": "The spatial hypercycle model",
+    "link": "https://www.complexity-explorables.org/explorables/eigenartig/",
+    "student": "Elena Thorhauer",
+    "date": "Wed. - 13.01.2027",
     "presentation": ""
   },
   {
